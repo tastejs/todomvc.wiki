@@ -7,7 +7,30 @@ The goal of each application is to clearly demonstrate the architectural design 
 Each Todo application should look and feel the same. To accomplish this there is a base index.html, todos.css and set of icons which have been provided. The index.html can be modified as needed by the application to enable templating and any other parts of the framework. However, the todos.css should only have minimal changes. The goal is to have each application look and function identically.
 
 ### Single JavaScript File Applications
-_We should probably put something here about how files can be laid out. The current backbone implementation has everything in a single js file, and this isn't the ideal. The backbone+require example breaks the application across multiple files, but require.js is not needed to do this._ Applications should be broken across files and folders in a way that best represents how larger applications could be built on the given framework. Single file js applications while sometimes easier to write tend to be less readable and understandable. If your framework is strongly biased towards single file applications, then using a single file is acceptable, but generally this doesn't scale to large applications which is where most of this architectural support has the most benefit.
+_We should probably put something here about how files can be laid out. The current backbone implementation has everything in a single js file, and this isn't the ideal. The backbone+require example breaks the application across multiple files, but require.js is not needed to do this._ 
+
+***I definitely agree that a single '.js' application isn't the best option. My thoughts are that we recommend adhering to using  ```js``` and ```css``` directories for scripts and styles with an index.html file used for markup. Any views/models/controllers/routers can then be arranged as needed in the ```js``` folder and we can recommend that they be split into sub-directories just so it's clear where everything this. If we wanted to be even more specific, we could say that all third party libraries used (e.g underscore/jquery/backbone etc.) be placed into a ```js/libs``` sub-directory. So, a typical app could be structured as follows:***
+
+* index.html
+* /css
+* ...style.css
+* /js
+* .../libs
+* .....underscore.js
+* .....backbone.js
+* .....jquery.js
+* .../models
+* .....todo.js
+* .../views
+* .....todoView.js
+* .../collections
+* .....todoList.js
+* .../routers
+* .....workspace.js
+
+    
+
+Applications should be broken across files and folders in a way that best represents how larger applications could be built on the given framework. Single file js applications while sometimes easier to write tend to be less readable and understandable. If your framework is strongly biased towards single file applications, then using a single file is acceptable, but generally this doesn't scale to large applications which is where most of this architectural support has the most benefit.
 
 ## The Application
 Probably the easiest way to get a feel for how an application should function is to view one of the many applications that already exist at http://addyosmani.github.com/todomvc What follows is the formal specification of features that should be present in a proper TodoMVC application implementation.  If you want to add a feature beyond what is listed here it should be discussed in a GitHub issue, as the feature will need to be added to all current applications if we decide to add it.
@@ -31,5 +54,5 @@ Above the task list there should be a "Mark all as complete" checkbox.  When che
 Below the task list there should be an area that shows how many items are left. Left aligned in this area should be text that reads "x items left" where x is the number of tasks that are incomplete. In the case that there is only one task that is incomplete, this text should read "1 item left". Right aligned on this same line should be a rounded button which reads "Clear y completed items" where y is the number of items that are complete. In the case that there is 1 complete item, then this should read "Clear 1 completed item". When there are no completed items this clear completed button should not be visible. When there are no tasks this area should be completely hidden.
 
 ### Questions
-_Do we enforce order? Some do some don't... should we have this?_
-_If we have order, should users be able to reorder?_
+*_Do we enforce order? Some do some don't... should we have this?_
+*_If we have order, should users be able to reorder?_
