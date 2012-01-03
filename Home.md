@@ -1,1 +1,1 @@
-Welcome to the todomvc wiki!
+Coming soon.
