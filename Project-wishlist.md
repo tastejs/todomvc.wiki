@@ -1,1 +1,1 @@
-Coming soon.
+Hitting escape should exit edit mode but leave the task unchanged. How do we make this discoverable?
