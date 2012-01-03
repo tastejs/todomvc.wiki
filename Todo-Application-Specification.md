@@ -36,6 +36,9 @@ Applications should be broken across files and folders in a way that best repres
 Probably the easiest way to get a feel for how an application should function is to view one of the many applications that already exist at http://addyosmani.github.com/todomvc What follows is the formal specification of features that should be present in a proper TodoMVC application implementation.  If you want to add a feature beyond what is listed here it should be discussed in a GitHub issue, as the feature will need to be added to all current applications if we decide to add it.
 
 ### Todo Persistence
+
+***At present, a number of the apps currently support storing data in localStorage if it's supported. Do you that it would be worth us moving these apps over to using store.js as a cross-browser persistence solution or is it enough that we just use localStorage?***
+
 Each application should use localStorage to persist tasks between page refreshes. Each of these applications will be running within the same origin, so they will share the same localStorage. Since each application can store its tasks in any arbitrary format applications should store their items in an application specific location. The current standard for this is to store tasks in localStorage['todos-framework'] where framework is replaced with the name of the framework. This ensures that different implementations do not interfere with one another.
 
 ### Task Creation
@@ -47,6 +50,8 @@ The task list should show a list of all current tasks. Each task should have a c
 ### Task Editing
 When a user enters task editing mode the task in the task list should be changed from a checkbox with a label to a textbox taking up the same area that is filled with the value of the task. The user can enter a new value for the task, and upon hitting enter the task list is returned to its normal display with the new value for the given task. _Hitting escape should exit edit mode but leave the task unchanged._
 
+***I'm on the fence about the last line in task editing. If we're going to support it, should we find a way to make it clear that this is a feature (from a usage perspective) or just assume the user might try to escape? The reason I bring this up is we ideally don't want someone to review the code and wonder why those lines of code are there if the feature isn't clearly marked. Open to your take on this. Feel free to disagree!***
+
 ### Mark All
 Above the task list there should be a "Mark all as complete" checkbox.  When checked this checkbox should toggle the state of all the other tasks to match the state of the mark all checkbox.  This means that if the mark all checkbox was checked and is unchecked after the user clicks it, all other tasks should be unchecked (marked as incomplete). When there are no tasks present, this checkbox should be completely hidden.
 
@@ -56,3 +61,5 @@ Below the task list there should be an area that shows how many items are left. 
 ### Questions
 *_Do we enforce order? Some do some don't... should we have this?_
 *_If we have order, should users be able to reorder?_
+
+*** When I was writing up some entries for the Backbone book, I found it quite useful having to deal with order as it introduces one more syncing aspect between models and user interaction to consider. That said, my one concern is that those wishing to implement order (i.e drag/sort) may feel this requirement is a little much. I imagine some might just throw in a jQuery plugin (or even jQUI) to fill this requirement or struggle with time to implement this without a library. We could of course support order without the need to let users reorder which demonstrates the problem without adding too much to the specs. What do you think? Up for whatever is reasonable***
