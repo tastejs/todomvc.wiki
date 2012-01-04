@@ -1,1 +1,9 @@
-Hitting escape should exit edit mode but leave the task unchanged. How do we make this discoverable?
+# Frameworks
+
+## Proposed Frameworks
+
+
+## In Development Frameworks
+
+* Google Closure Relief by: https://github.com/mohamedmansour
+* Dojo by: 
