@@ -7,5 +7,5 @@
 
 ### In Development Frameworks
 
-* Google Closure Relief by: https://github.com/mohamedmansour
-* Dojo by: 
+* Google Closure Relief by: https://github.com/mohamedmansour/todomvc
+* Dojo by: https://github.com/jthomas/todomvc
