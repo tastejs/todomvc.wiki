@@ -11,7 +11,7 @@ Applications should be broken across files and folders in a way that best repres
 
 * index.html
 * /css
-* ...style.css
+* ...app.css
 * /img
 * ...destroy.png
 * ...edit.png
