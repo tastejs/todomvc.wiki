@@ -66,16 +66,16 @@ New todos are entered in the input at the top of the app. Pressing Enter creates
 
 ### Mark all as complete
 
-The "Mark all as complete" checkbox toggles all the todos to the same state as itself. Make sure to clear the checked state after the user clicks the "Clear completed" button. It should also get updated when single todo items are checked.
+The "Mark all as complete" checkbox toggles all the todos to the same state as itself. Make sure to clear the checked state after the user clicks the "Clear completed" button. It should also get updated when single todo items are checked. Eg. When all the todos are checked it should also get checked.
 
 
 ### Item
 
 A todo item has three possible interactions:
 
-1. Clicking the checkbox marks the todo as complete by updating it's `complete` value and toggling the class `complete` on it's parent `<li>`
+1. Clicking the checkbox marks the todo as complete by updating it's `completed` value and toggling the class `completed` on it's parent `<li>`
 
-2. Double-clicking the container (`.view`) activates editing mode, by toggling the class `editing` on it's parent `<li>`
+2. Double-clicking the container (`.view`) activates editing mode, by toggling the `.editing` on it's parent `<li>`
 
 3. Hovering over the todo shows the remove button (`.destroy`)
 
