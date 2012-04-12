@@ -46,7 +46,7 @@ js
 
 Please try to keep the HTML as close to the template as possible. Remove the comments from the HTML when done. The `base.css` file should not be touched. If you need to change some styles, use the `app.css` file, but try to keep it to a minimum.
 
-This project uses tab indention and follows the [Idiomatic guide](https://github.com/rwldrn/idiomatic.js) to writing JavaScript. Please ensure your code follows this closely. If something is unclear, follow the existing style.
+This project uses tab indention and follows the [Idiomatic guide](https://github.com/rwldrn/idiomatic.js) to writing JavaScript. Please ensure your code follows this closely. If something is unclear, follow the existing style. Use double-quotes in HTML and single-quotes in JS and CSS.
 
 
 ### Persistence
