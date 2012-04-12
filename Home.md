@@ -1,6 +1,3 @@
-# TodoMVC
-
-
 ## Contribute
 
 - [App Specification](App-Specification)
