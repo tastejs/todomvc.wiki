@@ -1,0 +1,95 @@
+# App specification
+
+The goal of TodoMVC is to create a common todo app in many different frameworks. To be able to do so effectively, it's important to have some guidelines.
+
+We have created a [template](https://github.com/addyosmani/todomvc/tree/master/template) that should be used as the base when implementing a todo app. Before starting to implement an app, we recommend you interact with some of the other apps to see how they're built and how they behave.
+
+
+### General
+
+When there are no todos, `#main` and `#footer` should be hidden.
+
+
+### UX
+
+To make it easy to compare frameworks, the app should look and behave exactly like the template and the other examples.
+
+
+### Structure
+
+This is the base file structure:
+
+```
+index.html
+css
+└── app.css
+js
+├── app.js
+└── libs
+```
+
+Components should be split up into separate files and placed into folders where it makes the most sense.
+
+Example:
+
+```
+js
+├── app.js
+├── controllers
+│   └── todos.js
+└── models
+    └── todo.js
+```
+
+
+### Code
+
+Please try to keep the HTML as close to the template as possible. Remove the comments from the HTML when done. The `base.css` file should not be touched. If you need to change some styles, use the `app.css` file, but try to keep it to a minimum.
+
+This project uses tab indention and follows the [Idiomatic guide](https://github.com/rwldrn/idiomatic.js) to writing JavaScript. Please ensure your code follows this closely. If something is unclear, follow the existing style.
+
+
+### Persistence
+
+Your app should dynamically persist the todos to localStorage. If the framework has capabilities for persisting data (i.e. Backbone.sync), use that, otherwise vanilla localStorage. If possible, use the keys `id`, `title`, `completed` for each item. Make sure to use this format for the localStorage name: `todos-[framework]`.
+
+
+### Routing
+
+Routing is required for frameworks that supports it, otherwise just ignore this. The following routes should be implemented: `#/` (all - default), `#/active` and `#/completed`. When the route changes the todo list should be filtered and the `selected` class on the filter links should be toggled.
+
+
+### New todo
+
+New todos are entered in the input at the top of the app. Pressing Enter creates the todo, appends it to the todo list and clears the input. Make sure to `.trim()` the input and then check that it's not empty before creating a new todo.
+
+
+### Mark all as complete
+
+The "Mark all as complete" checkbox toggles all the todos to the same state as itself. Make sure to clear the checked state after the user clicks the "Clear completed" button. It should also get updated when single todo items are checked.
+
+
+### Item
+
+A todo item has three possible interactions:
+
+1. Clicking the checkbox marks the todo as complete by updating it's `complete` value and toggling the class `complete` on it's parent `<li>`
+
+2. Double-clicking the container (`.view`) activates editing mode, by toggling the class `editing` on it's parent `<li>`
+
+3. Hovering over the todo shows the remove button (`.destroy`)
+
+
+### Editing
+
+When editing mode is activated it will hide the other controls and bring forward an input that contains the todo title, which should be selected. The edit should be saved on both blur and enter, and the `editing` class should be removed. Make sure to `.trim()` the input and then check that it's not empty. If it's empty the todo should instead be removed.
+
+
+### Counter
+
+Displays the number of active todos in a pluralized form. Make sure the number is wrapped by a `<strong>` tag. Example: **2** items left
+
+
+### Clear button
+
+Button which displays the number of checked todos in a pluralized form, and when clicked removes them. Should be hidden when there are no checked todos.
