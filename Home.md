@@ -1,6 +1,6 @@
 ## Contribute
 
-- [App Specification](App-Specification)
+- [App Specification][App-Specification]
 
 
 ## Browser Compatibility
