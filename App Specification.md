@@ -25,7 +25,7 @@ css
 └── app.css
 js
 ├── app.js
-└── libs
+└── lib
 ```
 
 Components should be split up into separate files and placed into folders where it makes the most sense.
