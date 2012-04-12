@@ -17,7 +17,7 @@ To make it easy to compare frameworks, the app should look and behave exactly li
 
 ### Structure
 
-This is the base file structure:
+Recommended file structure:
 
 ```
 index.html
@@ -27,6 +27,8 @@ js
 ├── app.js
 └── lib
 ```
+
+Try to follow this structure as close a possible while still keeping to the frameworks best practices.
 
 Components should be split up into separate files and placed into folders where it makes the most sense.
 
