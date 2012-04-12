@@ -1,4 +1,4 @@
-# App specification
+# App Specification
 
 The goal of TodoMVC is to create a common todo app in many different frameworks. To be able to do so effectively, it's important to have some guidelines.
 
