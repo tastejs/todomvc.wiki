@@ -93,6 +93,6 @@ When editing mode is activated it will hide the other controls and bring forward
 Displays the number of active todos in a pluralized form. Make sure the number is wrapped by a `<strong>` tag. Example: **2** items left
 
 
-### Clear button
+### Clear completed button
 
-Button which displays the number of checked todos in a pluralized form, and when clicked removes them. Should be hidden when there are no checked todos.
+Displays the number of completed todos, and when clicked, removes them. Should be hidden when there are no completed todos.
