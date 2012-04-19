@@ -2,7 +2,7 @@
 
 The goal of TodoMVC is to create a common todo app in many different frameworks. To be able to do so effectively, it's important to have some guidelines.
 
-We have created a [template](https://github.com/addyosmani/todomvc/tree/master/template) that should be used as the base when implementing a todo app. Before starting to implement an app, we recommend you interact with some of the other apps to see how they're built and how they behave.
+We have created a [template](https://github.com/addyosmani/todomvc/tree/master/template) that should be used as the base when implementing a todo app. Before starting to implement an app, we recommend you interact with some of the other apps to see how they're built and how they behave. If something is unclear or could be improved, [let us know](https://github.com/addyosmani/todomvc/issues).
 
 
 ### General
