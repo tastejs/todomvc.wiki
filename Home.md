@@ -5,7 +5,7 @@ We're happy to accept contributions in the form of new apps, bug fixes, issues, 
 Before submitting a pull request for a new app:
 
 - **Read the [App Specification](wiki/App-Specification) thoroughly**
-- Make sure it hasn't already been submitted or declined
+- Make sure it hasn't already been submitted or declined by searching the issue tracker.
 - Develop in a topic branch (not `master`) and submit against the `labs` folder in the master branch
 - Test in the supported browsers
 - <s>Check that it works the same as the other apps</s>  
