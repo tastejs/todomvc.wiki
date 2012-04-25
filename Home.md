@@ -9,7 +9,7 @@ Before submitting a pull request for a new app:
 - Develop in a topic branch (not `master`) and submit against the `labs` folder in the master branch
 - Test in the supported browsers
 - <s>Check that it works the same as the other apps</s>  
-Temporary: Until we get the other apps up to speed, use [this](https://github.com/addyosmani/todomvc/tree/ss/spine-rewrite/architecture-examples/spine) as a reference to check against
+Temporary: Until we get the other apps up to speed, use [this](https://github.com/addyosmani/todomvc/tree/master/architecture-examples/spine) as a reference to check against
 
 
 ## Browser Compatibility
