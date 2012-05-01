@@ -18,6 +18,11 @@ When there are no todos, `#main` and `#footer` should be hidden.
 To make it easy to compare frameworks, the app should look and behave exactly like the template and the other examples.
 
 
+### Compatibility
+
+We require apps to work in every browser we [support](https://github.com/addyosmani/todomvc/wiki). There's a `ie.js` file in the assets folder which contains [html5shim](http://code.google.com/p/html5shim/), [es5-shim](https://github.com/kriskowal/es5-shim), [classList.js](https://github.com/eligrey/classList.js), [outerHTML](https://gist.github.com/1044128) to let you to develop without having to think about legacy browsers.
+
+
 ### Structure
 
 Recommended file structure:
