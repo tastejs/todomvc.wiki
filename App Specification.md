@@ -49,7 +49,7 @@ js
 
 ### Code
 
-Please try to keep the HTML as close to the template as possible. Remove the comments from the HTML when done. The `base.css` file should be referenced from the assets folder and not be touched. If you need to change some styles, use the `app.css` file, but try to keep it to a minimum.
+Please try to keep the HTML as close to the template as possible. Remove the comments from the HTML when done. The `base.css` file should be referenced from the assets folder and not be touched. If you need to change some styles, use the `app.css` file, but try to keep it to a minimum. Remember to update the relative paths when using the template.
 
 This project uses tab indention and follows the [Idiomatic guide](https://github.com/rwldrn/idiomatic.js) to writing JavaScript*, especially the part about [beautiful syntax](https://github.com/rwldrn/idiomatic.js/#spacing). Please ensure your code follows this closely. If something is unclear, follow the existing style. Use double-quotes in HTML and single-quotes in JS and CSS.
 
