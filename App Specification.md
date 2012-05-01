@@ -100,7 +100,7 @@ A todo item has three possible interactions:
 
 ### Editing
 
-When editing mode is activated it will hide the other controls and bring forward an input that contains the todo title, which should be selected by using `.select()` and not `.focus()`. The edit should be saved on both blur and enter, and the `editing` class should be removed. Make sure to `.trim()` the input and then check that it's not empty. If it's empty the todo should instead be removed.
+When editing mode is activated it will hide the other controls and bring forward an input that contains the todo title, which should be selected by using `.select()` and not `.focus()`. The edit should be saved on both blur and enter, and the `editing` class should be removed. Make sure to `.trim()` the input and then check that it's not empty. If it's empty the todo should instead be destroyed.
 
 
 ### Counter
