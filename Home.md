@@ -12,6 +12,12 @@ Before submitting a pull request for a new app:
 Temporary: Until we get the other apps up to speed, use [this](https://github.com/addyosmani/todomvc/tree/master/architecture-examples/spine) as a reference to check against
 
 
+## Pages
+
+- [Other implementations](wiki/Other-implementations)  
+  *Implementation that didn't make it into the project*
+
+
 ## Browser Compatibility
 
 - Chrome: current - 1 version
