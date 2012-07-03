@@ -2,9 +2,17 @@ Due to the current number of MVC/MVVM/MV* frameworks in circulation at the momen
 
 
 ### Backbone with sorting
+
 Backbone example with sorting of todos using jQuery UI.
-[Source](https://github.com/Xeoncross/todomvc/tree/backbone_0.9.2/architecture-examples/backbone)
+- [Source](https://github.com/Xeoncross/todomvc/tree/backbone_0.9.2/architecture-examples/backbone)
 
 
 ### ExtJS using widgets
-[Source](https://github.com/ettavolt/todomvc/tree/extjs/architecture-examples/extjs)
+
+- [Source](https://github.com/ettavolt/todomvc/tree/extjs/architecture-examples/extjs)
+
+
+### AngularJS + PersistenceJS
+
+- [Source](https://github.com/todomvcforks/todomvc_angularjs_persistencejs)
+- [Demo](http://todomvcforks.github.com/todomvc_angularjs_persistencejs)
