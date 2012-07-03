@@ -1,6 +1,6 @@
 ## Contribute
 
-We're happy to accept contributions in the form of new apps, bug fixes, issues, etc. If you want to help out, add a comment on the issue you want to work on and start hacking.
+We're happy to accept contributions in the form of new apps, bug fixes, issues, etc. If you want to help out, add a comment on the issue you want to work on and start hacking. Please open a issue for discussion before submitting framework combinations (eg. Backbone + RequireJS).
 
 Before submitting a pull request for a new app:
 
