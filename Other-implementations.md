@@ -13,7 +13,8 @@ Backbone example with sorting of todos using jQuery UI.
 
 ### ExtJS using widgets
 
-- [Source](https://github.com/ettavolt/todomvc/tree/extjs/architecture-examples/extjs)
+- [Source](https://github.com/todomvcforks/todomvc_extjs_widgets)
+- [Demo](http://todomvcforks.github.com/todomvc_extjs_widgets/architecture-examples/extjs/)
 
 
 ### AngularJS + Persistence.js
