@@ -19,10 +19,10 @@ Backbone example with sorting of todos using jQuery UI.
 ### AngularJS + Persistence.js
 
 - [Source](https://github.com/todomvcforks/todomvc_angularjs_persistencejs)
-- [Demo](http://todomvcforks.github.com/todomvc_angularjs_persistencejs)
+- [Demo](http://todomvcforks.github.com/todomvc_angularjs_persistencejs/architecture-examples/angularjs_persistencejs/)
 
 
 ### Ember.js + Persistence.js
 
 - [Source](https://github.com/todomvcforks/todomvc_emberjs_persistencejs)
-- [Demo](http://todomvcforks.github.com/todomvc_emberjs_persistencejs)
+- [Demo](http://todomvcforks.github.com/todomvc_emberjs_persistencejs/labs/architecture-examples/emberjs_persistencejs/)
