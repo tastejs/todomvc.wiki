@@ -20,8 +20,8 @@ Temporary: Until we get the other apps up to speed, use [this](https://github.co
 
 ## Browser Compatibility
 
-- Chrome: current - 1 version
-- Firefox: current - 1 version
-- Opera: current - 1 version
+- Chrome: current
+- Firefox: current
+- Opera: current
 - Internet Explorer 8+
-- Safari 5.1+
+- Safari 5.1.7+
