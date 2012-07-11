@@ -74,7 +74,7 @@ Your app should dynamically persist the todos to localStorage. If the framework 
 
 ### Routing
 
-Routing is required for all frameworks. Use the built-in capabilities if supported, otherwise use the  [Crossroads.js](http://millermedeiros.github.com/crossroads.js/) routing library, which depends on js-signals, both in the assets folder. The following routes should be implemented: `#/` (all - default), `#/active` and `#/completed`. When the route changes the todo list should be filtered on a model level and the `selected` class on the filter links should be toggled. When an item is updated while in a filtered state, it should be updated accordingly. E.g. if the filter is `Active` and the item is checked, it should be hidden.
+Routing is required for all frameworks. Use the built-in capabilities if supported, otherwise use the  [Crossroads.js](http://millermedeiros.github.com/crossroads.js/) routing library, which depends on js-signals, both in the assets folder. The following routes should be implemented: `#/` (all - default), `#/active` and `#/completed`. When the route changes the todo list should be filtered on a model level and the `selected` class on the filter links should be toggled. When an item is updated while in a filtered state, it should be updated accordingly. E.g. if the filter is `Active` and the item is checked, it should be hidden. Make sure the active filter is persisted on reload.
 
 
 ### New todo
