@@ -12,6 +12,14 @@ Backbone example with sorting of todos using jQuery UI.
 - [Demo](http://todomvcforks.github.com/todomvc_backbone_sorting/architecture-examples/backbone/)
 
 
+### Backbone.Marionette
+
+> Backbone.Marionette is a composite application library for Backbone.js that aims to simplify the construction of large scale JavaScript applications. It is a collection of common design and implementation patterns found in the applications that I (Derick Bailey) have been building with Backbone, and includes various pieces inspired by composite application architectures, such as Microsoft's "Prism" framework.
+
+- [Source](https://github.com/derickbailey/todomvc/tree/marionette)
+- [Project](https://github.com/derickbailey/backbone.marionette)
+
+
 ### ExtJS using widgets
 
 - [Source](https://github.com/todomvcforks/todomvc_extjs_widgets)
