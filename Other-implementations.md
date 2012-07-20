@@ -1,5 +1,13 @@
 Due to the current number of MVC/MVVM/MV* frameworks in circulation at the moment, it's not always possible to include each one in TodoMVC, but we would still like to show some of them off here.
 
+## Non-MVC
+
+### ClojureScript + C2
+
+> Clojure is a lisp-dialect on the JVM, and ClojureScript is Clojure compiled to JavaScript.
+This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure library, which is (roughly) what would happen if Knockout.js and D3.js had a baby and raised it on a diet of 100% organic, free-range, immutable data structures.
+
+- [Source](https://github.com/lynaghk/c2-demos/tree/master/todoMVC)
 
 
 ## Combinations
