@@ -4,21 +4,14 @@ Due to the current number of MVC/MVVM/MV* frameworks in circulation at the momen
 ### ClojureScript One
 This submission [0] uses the ClojureScript One MVC framework.
 
-ClojureScript One [1] is a "IDE in the browser" to develop/test/deploy web apps in Clojure/ClojureScript
+> ClojureScript One [1] is a "IDE in the browser" to develop/test/deploy web apps in Clojure/ClojureScript
 View part is done with Enfocus [2]. 
 A demo is in line [3]
+* [0] [source](http://github.com/phperret/cjone-todomvc)
+* [1] [CjOne](http://clojurescriptone.com)
+* [2] [Enfocus](https://github.com/ckirkendall/enfocus)
+* [3] [demo](http://todomvc.herokuapp.com)
 
-***
-
-[0] [source](http://github.com/phperret/cjone-todomvc)
-
-[1] [CjOne](http://clojurescriptone.com)
-
-[2] [Enfocus](https://github.com/ckirkendall/enfocus)
-
-[3] [demo](http://todomvc.herokuapp.com)
-
-***
 
 ## Non-MVC
 
