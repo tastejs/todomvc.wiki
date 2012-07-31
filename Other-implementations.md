@@ -1,7 +1,7 @@
 Due to the current number of MVC/MVVM/MV* frameworks in circulation at the moment, it's not always possible to include each one in TodoMVC, but we would still like to show some of them off here.
 
-## MVC ClojureScript One
-
+## MVC 
+### ClojureScript One
 This submission [0] uses the ClojureScript One MVC framework.
 
 ClojureScript One [1] is a "IDE in the browser" to develop/test/deploy web apps in Clojure/ClojureScript
