@@ -7,7 +7,7 @@ We're happy to accept contributions in the form of new apps, bug fixes, issues, 
 
 - Develop in a topic branch (not `master`) and submit against the `labs` folder in the master branch
 - Squash your commits
-- Write a good description of your PR and why we should land it
+- Write a convincing description of your PR and why we should land it
 
 
 ### Submitting a new app
