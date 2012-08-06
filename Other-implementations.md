@@ -11,10 +11,10 @@ This submission [0] uses the ClojureScript One MVC framework.
 View part is done with Enfocus/Enlive [2]. 
 A demo is in line [3]
 
-* [0] [source](http://github.com/phperret/cjone-todomvc)
+* [0] [Source](http://github.com/phperret/cjone-todomvc)
 * [1] [CjOne](http://clojurescriptone.com)
 * [2] [Enfocus](https://github.com/ckirkendall/enfocus) [Enlive](https://github.com/cgrand/enlive)
-* [3] [demo](http://todomvc.herokuapp.com)
+* [3] [Demo](http://todomvc.herokuapp.com)
 
 
 ### Broke.js
