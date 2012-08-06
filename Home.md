@@ -1,12 +1,13 @@
 ## Contribute
 
-We're happy to accept contributions in the form of new apps, bug fixes, issues, etc. If you want to help out, add a comment on the issue you want to work on and start hacking. Please open a issue for discussion before submitting framework combinations (eg. Backbone + RequireJS).
+We're happy to accept contributions in the form of new apps, bug fixes, issues, etc. If you want to help out, add a comment on the issue you want to work on and start hacking. Please open an issue for discussion before submitting framework combinations (eg. Backbone + RequireJS).
 
 
 ### Pull request guidelines
 
 - Develop in a topic branch (not `master`) and submit against the `labs` folder in the master branch
 - Squash your commits
+- Write a good description of your PR and why we should land it
 
 
 ### Submitting a new app
