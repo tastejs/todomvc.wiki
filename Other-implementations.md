@@ -70,3 +70,7 @@ Backbone example with sorting of todos using jQuery UI.
 
 - [Source](https://github.com/todomvcforks/todomvc_emberjs_persistencejs)
 - [Demo](http://todomvcforks.github.com/todomvc_emberjs_persistencejs/labs/architecture-examples/emberjs_persistencejs/)
+
+### Meteor in CoffeeScript
+
+- [Source](https://github.com/marcandre/todomvc/tree/new_meteor)
