@@ -5,7 +5,7 @@ We're happy to accept contributions in the form of new apps, bug fixes, issues, 
 
 ### Pull request guidelines
 
-- Develop in a topic branch (not `master`) and submit against the `labs` folder in the master branch
+- Develop in a topic branch (not `master`) and submit against the `labs` folder in the default `gh-pages` branch
 - Squash your commits
 - Write a convincing description of your PR and why we should land it
 
