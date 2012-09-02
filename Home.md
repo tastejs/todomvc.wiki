@@ -21,6 +21,8 @@ Temporary: Until we get the other apps up to speed, use [this](https://github.co
 
 ## Pages
 
+- [Articles](wiki/Articles)
+
 - [Other implementations](wiki/Other-implementations)  
   *Implementation that didn't make it into the project*
 
@@ -30,5 +32,5 @@ Temporary: Until we get the other apps up to speed, use [this](https://github.co
 - Chrome: current
 - Firefox: current
 - Opera: current
+- Safari: current
 - Internet Explorer 8+
-- Safari 5.1.7+
