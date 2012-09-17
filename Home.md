@@ -8,8 +8,4 @@
 
 ## Browser Compatibility
 
-- Chrome: current
-- Firefox: current
-- Opera: current
-- Safari: current
-- Internet Explorer 8+
+Modern browser (latest: Chrome, Firefox, Opera, Safari, IE9)
