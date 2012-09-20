@@ -1,5 +1,3 @@
-## Pages
-
 - [Articles](wiki/Articles)
 
 - [Other implementations](wiki/Other-implementations)  
