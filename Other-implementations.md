@@ -36,6 +36,15 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 - [Source](https://github.com/lynaghk/c2-demos/tree/master/todoMVC)
 
 
+### abaaso
+
+abaaso is an enterprise class, light weight, RESTful JavaScript framework that provides a set of classes and object prototyping to ease the creation and maintenance of pure JavaScript applications. TodoMVC is 'offline', or 'uncoupled' from a Server, so this version provides an alternative way to do the application with a focus on events & OOP, which create a reactive GUI.
+
+- [Source](https://github.com/avoidwork/todomvc/tree/abaaso/labs/dependency-examples/abaaso_require)
+- [Website](http://abaaso.com)
+- [Demo](http://todomvc.avoidwork.com/labs/dependency-examples/abaaso_require/)
+
+
 ## Combinations
 
 
