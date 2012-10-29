@@ -83,3 +83,11 @@ Backbone example with sorting of todos using jQuery UI.
 ### Meteor in CoffeeScript
 
 - [Source](https://github.com/marcandre/todomvc/tree/new_meteor)
+
+### Backbone.js + LMD
+
+LMD: Lazy Module Declaration - powerful yet simple loader/builder. LMD is not yet another RequireJS - it is different.
+
+- [Project](https://github.com/azproduction/lmd/)
+- [Demo](http://azproduction.ru/lmd/examples/backbone_lmd/index.html)
+- [Source](https://github.com/azproduction/lmd/tree/master/examples/backbone_lmd)
