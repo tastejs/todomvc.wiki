@@ -91,3 +91,17 @@ LMD: Lazy Module Declaration - powerful yet simple loader/builder. LMD is not ye
 - [Project](https://github.com/azproduction/lmd/)
 - [Demo](http://azproduction.ru/lmd/examples/backbone_lmd/index.html)
 - [Source](https://github.com/azproduction/lmd/tree/master/examples/backbone_lmd)
+
+### LibJS
+
+>LibJS - is a project with bunch of libraries:
+* MaskJS = brings syntax similar to zen coding and the fastest template engine.
+* CompoJS = brings OOP(Component Oriented Markup) to mask templates
+* IncludeJS = resource loader/builder (script, views, styles, images ... @also from external resources)
+* ... others
+
+- [Project](http://libjs.it)
+- [Demo](http://libjs.it/todomvc/)
+- [Source - Architecture](https://github.com/tenbits/todomvc/tree/gh-pages/labs/architecture-examples/libjs)
+- [Source - Dependency](https://github.com/tenbits/todomvc/tree/gh-pages/labs/dependency-examples/libjs)
+
