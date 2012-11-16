@@ -1,3 +1,5 @@
+Here are some ideas for sample projects you could create with a framework (or library) to demonstrate how they approach solving specific problems.
+
 * GitHub API client
 * Twitter client
 * Calendar app
