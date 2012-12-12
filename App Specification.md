@@ -60,10 +60,8 @@ Please try to keep the HTML as close to the template as possible. Remove the com
 
 Make sure to follow these:
 
-- Tab indention
-- Follow the [Idiomatic guide](https://github.com/rwldrn/idiomatic.js) to writing JavaScript*, especially the part about [beautiful syntax](https://github.com/rwldrn/idiomatic.js/#spacing). Please ensure your code follows this closely. If something is unclear, follow the existing style.
+- Follow our [code style](https://github.com/addyosmani/todomvc/blob/gh-pages/contributing.md#code-style)
 - Use double-quotes in HTML and single-quotes in JS and CSS.
-- JS code should pass [JSHint](http://jshint.com).
 - Use minified version of third-party code and put it in the `lib` folder.
 - Use a constant instead of the keyCode directly: `var ENTER_KEY = 13;`
 
