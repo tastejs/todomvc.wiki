@@ -7,6 +7,7 @@ Here are some ideas for sample projects you could create with a framework (or li
       3. An app that displays how much of a project’s overall codebase you’ve contributed
 * Twitter client
 * Calendar app
+* Photo sharing app
 * Reminders app
 * YouTube API/search client
 * Instagram kind of client
