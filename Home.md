@@ -1,10 +1,10 @@
 - [Contribution guidelines](https://github.com/addyosmani/todomvc/blob/gh-pages/contributing.md)
 
-- [App specification](wiki/App-Specification)
+- [[App specification]]
 
-- [Articles](wiki/Articles)
+- [[Articles]]
 
-- [Other implementations](wiki/Other-implementations)  
-  *Implementation that didn't make it into the project*
+- [[Other implementations]]
+  *(implementation that didn't make it into the project)*
 
 - [[Related projects]]
