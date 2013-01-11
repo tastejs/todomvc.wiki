@@ -5,7 +5,8 @@ Various projects related to TodoMVC
 
 Helping you select a cross-platform mobile framework
 
-[Site](http://propertycross.com)
+[Site](http://propertycross.com)  
+[Introducing PropertyCross](http://www.scottlogic.co.uk/blog/colin/2012/12/introducing-propertycross-helping-you-select-a-cross-platform-mobile-framework/)
 
 > Developers are now finding themselves having to author applications for a diverse range of mobile platforms (iOS, Android, Windows Phone, …), each of which have their own ‘native’ development languages, tools and environment.
 
