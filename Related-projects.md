@@ -18,8 +18,8 @@ Helping you select a cross-platform mobile framework
 
 ## Breakouts
 
-[Breakouts site](http://city41.github.com.breakouts)  
-[on github](https://github.com/city41/breakouts)  
+[Site](http://city41.github.com.breakouts)  
+[GitHub repo](https://github.com/city41/breakouts)  
 [Companion article](http://buildnewgames.com/game-engine-comparison/)  
   
 > Breakouts is the TodoMVC formula applied to JavaScript game engines. It's a collection of the game Breakout implemented in various engines. 
