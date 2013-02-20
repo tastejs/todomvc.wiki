@@ -92,6 +92,13 @@ LMD: Lazy Module Declaration - powerful yet simple loader/builder. LMD is not ye
 - [Demo](http://azproduction.ru/lmd/examples/backbone_lmd/index.html)
 - [Source](https://github.com/azproduction/lmd/tree/master/examples/backbone_lmd)
 
+### Backbone.js + Socket.IO + Express.js + MongoDB
+
+Realtime implementation by Ishuah Kariuki.
+
+- [Project](https://github.com/ishuah91/Nodejs-MongoDb-TodoMVC)
+- [Demo](http://ishuah.com:8080/)
+
 ### LibJS
 
 >LibJS - is a project with bunch of libraries:
@@ -104,4 +111,3 @@ LMD: Lazy Module Declaration - powerful yet simple loader/builder. LMD is not ye
 - [Demo](http://libjs.it/todomvc/)
 - [Source - Architecture](https://github.com/tenbits/todomvc/tree/gh-pages/labs/architecture-examples/libjs)
 - [Source - Dependency](https://github.com/tenbits/todomvc/tree/gh-pages/labs/dependency-examples/libjs)
-
