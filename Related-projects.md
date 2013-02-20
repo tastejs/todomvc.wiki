@@ -15,3 +15,11 @@ Helping you select a cross-platform mobile framework
 > To help solve this problem PropertyCross presents a non-trivial application, for searching UK property listings, developed using a range of cross-platform technologies and frameworks. Our aim is to provide developers with a practical insight into the strengths and weaknesses of each framework.
 
 > This project was heavily inspired by TodoMVC, which allows the comparison of JavaScript frameworks.
+
+## Breakouts
+
+[Breakouts site](http://city41.github.com.breakouts)
+[on github](https://github.com/city41/breakouts)
+[Companion article](http://buildnewgames.com/game-engine-comparison/)
+
+> Breakouts is the TodoMVC formula applied to JavaScript game engines. It's a collection of the game Breakout implemented in various engines. 
