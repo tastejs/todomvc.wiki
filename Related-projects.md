@@ -22,4 +22,11 @@ Helping you select a cross-platform mobile framework
 [GitHub repo](https://github.com/city41/breakouts)  
 [Companion article](http://buildnewgames.com/game-engine-comparison/)  
   
-> Breakouts is the TodoMVC formula applied to JavaScript game engines. It's a collection of the game Breakout implemented in various engines. 
+> Breakouts is the TodoMVC formula applied to JavaScript game engines. It's a collection of the game Breakout implemented in various engines.
+
+
+## TodoFRP
+
+[GitHub repo](https://github.com/lynaghk/todoFRP)
+
+> TodoFRP is TodoMVC's bizaro-world twin, where functional reactive programming styles tightly constrain mutable state and JavaScript is but a mere compilation target of languages with completely different semantics.
