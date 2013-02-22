@@ -111,3 +111,8 @@ Realtime implementation by Ishuah Kariuki.
 - [Demo](http://libjs.it/todomvc/)
 - [Source - Architecture](https://github.com/tenbits/todomvc/tree/gh-pages/labs/architecture-examples/libjs)
 - [Source - Dependency](https://github.com/tenbits/todomvc/tree/gh-pages/labs/dependency-examples/libjs)
+
+### Harmony + jQuery BBQ
+- [Project](https://github.com/fredyang/harmony)
+- [Source Architecture] (https://github.com/fredyang/todomvc/tree/gh-pages/architecture-examples/harmony)
+- [Demo](http://jsbin.com/ixoxac/1/edit)
