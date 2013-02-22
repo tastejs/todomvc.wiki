@@ -67,7 +67,6 @@ Make sure to follow these:
 - Use minified version of third-party code and put it in the `lib` folder.
 - Use a constant instead of the keyCode directly: `var ENTER_KEY = 13;`
 
-\**If you're using CoffeScript this applies to the source files and not the generated output.*
 
 ### Persistence
 
