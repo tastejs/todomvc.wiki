@@ -45,6 +45,13 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 - [Demo](http://todomvc.abaaso.com/labs/dependency-examples/abaaso_require/)
 
 
+### Laces.js
+
+> Laces.js provides you with a Model, but nothing more. It provides you with the laces to tie your model to whatever View or Controller you prefer. It consists of about 700 lines of JavaScript code, including whitespace and comments. Optionally, you can add one or more add-ons for extra features.
+
+- [Source](https://github.com/arendjr/laces.js)
+
+
 ## Combinations
 
 
