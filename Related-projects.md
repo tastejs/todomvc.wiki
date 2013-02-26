@@ -18,7 +18,7 @@ Helping you select a cross-platform mobile framework
 
 ## Breakouts
 
-[Site](http://city41.github.com.breakouts)  
+[Site](http://city41.github.com/breakouts)  
 [GitHub repo](https://github.com/city41/breakouts)  
 [Companion article](http://buildnewgames.com/game-engine-comparison/)  
   
