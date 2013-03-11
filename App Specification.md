@@ -22,20 +22,22 @@ To make it easy to compare frameworks, the app should look and behave exactly li
 
 ### Compatibility
 
-We require apps to work in every browser we [support](https://github.com/addyosmani/todomvc/blob/gh-pages/contributing.md#browser-compatibility). There's a `ie.js` file in the assets folder which contains [html5shim](http://code.google.com/p/html5shim/), [es5-shim](https://github.com/kriskowal/es5-shim), [classList.js](https://github.com/eligrey/classList.js), [outerHTML](https://gist.github.com/1044128) to let you develop without having to think about legacy browsers.
-
+We require apps to work in every browser we [support](https://github.com/addyosmani/todomvc/blob/gh-pages/contributing.md#browser-compatibility).
 
 ### Structure
 
 Recommended file structure:
 
-```
+```text/plain
 index.html
+component.json
+components/
 css
 └── app.css
-js
+js/
 ├── app.js
-└── lib
+├── controllers/
+└── models/
 ```
 
 Try to follow this structure as close a possible while still keeping to the frameworks best practices.
@@ -44,12 +46,12 @@ Components should be split up into separate files and placed into folders where 
 
 Example:
 
-```
-js
+```text/plain
+js/
 ├── app.js
-├── controllers
+├── controllers/
 │   └── todos.js
-└── models
+└── models/
     └── todo.js
 ```
 
@@ -67,6 +69,23 @@ Make sure to follow these:
 - Use minified version of third-party code and put it in the `lib` folder.
 - Use a constant instead of the keyCode directly: `var ENTER_KEY = 13;`
 
+### Dependency Management
+
+Unless it conflicts with the project's best practices, your example should use [bower](http://twitter.github.com/bower/) for package management. Specify your dependencies in a `component.json` file in the root directory of your app. The name of the component must follow the schema `todomvc-[framework]` and must include `todomvc-common` as dependency. An example `component.json` could look like this:
+
+```
+{
+  "name": "todomvc-sample",
+  "version": "0.0.0",
+  "dependencies": {
+    "underscore": "~1.4.4",
+    "jquery": "~1.9.1",
+    "todomvc-common": "~0.1.0"
+  }
+}
+```
+
+The files in `components/` should be limited to the files actually used by your example. That means documentation, READMEs and tests should not be included in the pull request.
 
 ### Persistence
 
