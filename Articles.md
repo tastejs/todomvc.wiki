@@ -10,3 +10,4 @@ From time to time, contributors involved in helping us write or port application
 * [TodoMVC in Opa](http://blog.erlware.org/2011/10/04/todomvc-in-opa/)
 * [A TodoMVC Closure example](http://www.scottlogic.co.uk/2012/02/a-todomvc-closure-example/)
 * [Exploring TodoMVC and Knockout.js with unobstrusive bindings](http://gratdevel.blogspot.co.uk/2012/02/exploring-todomvc-and-knockoutjs-with.html)
+* [Making Ember Easier](http://emberjs.com/blog/2013/03/21/making-ember-easier.html)
