@@ -14,6 +14,9 @@ Enjoy :D
 
 When there are no todos, `#main` and `#footer` should be hidden.
 
+## README
+
+All examples should include a short README describing the framework, the general implementation and the build process if required.
 
 ### UX
 
