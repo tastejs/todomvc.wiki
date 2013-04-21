@@ -51,6 +51,13 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 
 - [Source](https://github.com/arendjr/laces.js)
 
+### VanillaJS by Ondras
+
+> A fresh take on the existing "vanillajs" implementation in pure JavaScript. This version is rather short and compact, leverages JS prototypes and event handling using the [EventListener paradigm](https://developer.mozilla.org/en-US/docs/DOM/EventListener). Its goal is to show that a viable solution is well possible without tons of kilobytes of external tools - and that this solution is readable, maintainable and usable.
+
+- [Source](https://github.com/ondras/todomvc/tree/gh-pages/vanilla-examples/vanillajs-ondras)
+
+
 
 ## Combinations
 
