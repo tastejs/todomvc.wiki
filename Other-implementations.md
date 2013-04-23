@@ -130,3 +130,12 @@ Realtime implementation by Ishuah Kariuki.
 - [Project](https://github.com/fredyang/harmony)
 - [Source Architecture] (https://github.com/fredyang/todomvc/tree/gh-pages/architecture-examples/harmony)
 - [Demo](http://jsbin.com/ixoxac/1/edit)
+
+
+### AngularFire
+
+> [Firebase](http://www.firebase.com) bindings for [AngularJS](http://angularjs.org) that will make it even easier for developers to write rich, real-time web applications using the two technologies.
+
+- [Project](https://github.com/firebase/angularFire)
+- [Demo](http://firebase.github.io/angularFire/examples/todomvc/)
+- [Blog post](https://www.firebase.com/blog/2013-03-29-firebase-bindings-for-angular.html)
