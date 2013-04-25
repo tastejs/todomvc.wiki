@@ -32,6 +32,7 @@ A demo is in line [3]
 [aura]: https://github.com/aurajs/aura
 
 - [Source](https://github.com/Ensighten/Halo)
+- [Demo](http://ensighten.github.io/todomvc/labs/architecture-examples/halo/)
 
 ## Non-MV*
 
