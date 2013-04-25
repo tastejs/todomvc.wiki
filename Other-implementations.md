@@ -24,7 +24,14 @@ A demo is in line [3]
 - [Source](https://github.com/brokenseal/todomvc)
 - [Website](https://github.com/brokenseal/broke)
 
+### Halo
 
+> Halo is a client-side MVC framework based on [Addy Osmani's talks][aura-talks] about [Aura][aura]. It was conceived while [Aura][aura] was still in private development, causing some concepts to be shared and others to be significantly different.
+
+[aura-talks]: http://addyosmani.com/futureproofjs/
+[aura]: https://github.com/aurajs/aura
+
+- [Source](https://github.com/Ensighten/Halo)
 
 ## Non-MV*
 
