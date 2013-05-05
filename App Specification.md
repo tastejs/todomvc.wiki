@@ -33,8 +33,8 @@ Recommended file structure:
 
 ```text/plain
 index.html
-component.json
-components/
+bower.json
+bower_components/
 css
 └── app.css
 js/
@@ -74,7 +74,7 @@ Make sure to follow these:
 
 ### Dependency Management
 
-Unless it conflicts with the project's best practices, your example should use [bower](http://twitter.github.com/bower/) for package management. Specify your dependencies in a `component.json` file in the root directory of your app. The name of the component must follow the schema `todomvc-[framework]` and must include `todomvc-common` as dependency. An example `component.json` could look like this:
+Unless it conflicts with the project's best practices, your example should use [bower](http://twitter.github.com/bower/) for package management. Specify your dependencies in a `bower.json` file in the root directory of your app. The name of the component must follow the schema `todomvc-[framework]` and must include `todomvc-common` as dependency. An example `bower.json` could look like this:
 
 ```
 {
@@ -88,7 +88,7 @@ Unless it conflicts with the project's best practices, your example should use [
 }
 ```
 
-The files in `components/` should be limited to the files actually used by your example. That means documentation, READMEs and tests should not be included in the pull request.
+The files in `bower_components/` should be limited to the files actually used by your example. That means documentation, READMEs and tests should not be included in the pull request.
 
 ### Persistence
 
