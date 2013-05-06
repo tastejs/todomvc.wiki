@@ -2,27 +2,24 @@ Due to the current number of MVC/MVVM/MV* frameworks in circulation at the momen
 
 ## MV*
 
-
-### ClojureScript One
-
-This submission [0] uses the ClojureScript One MVC framework.
-
-> ClojureScript One [1] is a "IDE in the browser" to develop/test/deploy web apps in Clojure/ClojureScript
-View part is done with Enfocus/Enlive [2]. 
-A demo is in line [3]
-
-* [0] [Source](http://github.com/phperret/cjone-todomvc)
-* [1] [CjOne](http://clojurescriptone.com)
-* [2] [Enfocus](https://github.com/ckirkendall/enfocus) [Enlive](https://github.com/cgrand/enlive)
-* [3] [Demo](http://todomvc.herokuapp.com)
-
-
 ### Broke.js
 
 > The Broke Javascript Framework is a porting of the fantastic Django Web Framework on Javascript. It summarizes all the best concepts present in Django like url resolving, decoupling, DRY principle, project-specific settings and a pretty simple template engine. It could be put in the big Javascript MVC frameworks group outside there, but, as Django is, this is more a MTV (Model-Template-View) framework.
 
 - [Source](https://github.com/brokenseal/todomvc)
 - [Website](https://github.com/brokenseal/broke)
+
+### ClojureScript One
+
+This submission uses the ClojureScript One MVC framework.
+
+> ClojureScript One is a "IDE in the browser" to develop/test/deploy web apps in Clojure/ClojureScript
+View part is done with Enfocus/Enlive.
+
+* [CjOne](http://clojurescriptone.com)
+* [Enfocus](https://github.com/ckirkendall/enfocus) [Enlive](https://github.com/cgrand/enlive)
+* [Source](http://github.com/phperret/cjone-todomvc)
+* [Demo](http://todomvc.herokuapp.com)
 
 ### Halo
 
@@ -34,15 +31,8 @@ A demo is in line [3]
 - [Source](https://github.com/Ensighten/Halo)
 - [Demo](http://ensighten.github.io/todomvc/labs/architecture-examples/halo/)
 
+
 ## Non-MV*
-
-### ClojureScript + C2
-
-> Clojure is a lisp-dialect on the JVM, and ClojureScript is Clojure compiled to JavaScript.
-This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure library, which is (roughly) what would happen if Knockout.js and D3.js had a baby and raised it on a diet of 100% organic, free-range, immutable data structures.
-
-- [Source](https://github.com/lynaghk/c2-demos/tree/master/todoMVC)
-
 
 ### abaaso
 
@@ -52,6 +42,12 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 - [Website](http://abaaso.com)
 - [Demo](http://todomvc.abaaso.com/labs/dependency-examples/abaaso_require/)
 
+### ClojureScript + C2
+
+> Clojure is a lisp-dialect on the JVM, and ClojureScript is Clojure compiled to JavaScript.
+This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure library, which is (roughly) what would happen if Knockout.js and D3.js had a baby and raised it on a diet of 100% organic, free-range, immutable data structures.
+
+- [Source](https://github.com/lynaghk/c2-demos/tree/master/todoMVC)
 
 ### Laces.js
 
@@ -69,13 +65,18 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 
 ## Combinations
 
+### AngularFire
 
-### Backbone with sorting
+> [Firebase](http://www.firebase.com) bindings for [AngularJS](http://angularjs.org) that will make it even easier for developers to write rich, real-time web applications using the two technologies.
 
-Backbone example with sorting of todos using jQuery UI.
-- [Source](https://github.com/todomvcforks/todomvc_backbone_sorting)
-- [Demo](http://todomvcforks.github.com/todomvc_backbone_sorting/architecture-examples/backbone/)
+- [Project](https://github.com/firebase/angularFire)
+- [Demo](http://firebase.github.io/angularFire/examples/todomvc/)
+- [Blog post](https://www.firebase.com/blog/2013-03-29-firebase-bindings-for-angular.html)
 
+### AngularJS + Persistence.js
+
+- [Source](https://github.com/todomvcforks/todomvc_angularjs_persistencejs)
+- [Demo](http://todomvcforks.github.io/todomvc_angularjs_persistencejs/architecture-examples/angularjs_persistencejs/)
 
 ### Backbone.Marionette
 
@@ -84,31 +85,15 @@ Backbone example with sorting of todos using jQuery UI.
 - [Source](https://github.com/derickbailey/todomvc/tree/marionette)
 - [Project](https://github.com/derickbailey/backbone.marionette)
 
+### Backbone.js with sorting
 
-### ExtJS using widgets
-
-- [Source](https://github.com/todomvcforks/todomvc_extjs_widgets)
-- [Demo](http://todomvcforks.github.com/todomvc_extjs_widgets/architecture-examples/extjs/)
-
-
-### AngularJS + Persistence.js
-
-- [Source](https://github.com/todomvcforks/todomvc_angularjs_persistencejs)
-- [Demo](http://todomvcforks.github.com/todomvc_angularjs_persistencejs/architecture-examples/angularjs_persistencejs/)
-
-
-### Ember.js + Persistence.js
-
-- [Source](https://github.com/todomvcforks/todomvc_emberjs_persistencejs)
-- [Demo](http://todomvcforks.github.com/todomvc_emberjs_persistencejs/labs/architecture-examples/emberjs_persistencejs/)
-
-### Meteor in CoffeeScript
-
-- [Source](https://github.com/marcandre/todomvc/tree/new_meteor)
+Backbone example with sorting of todos using jQuery UI.
+- [Source](https://github.com/todomvcforks/todomvc_backbone_sorting)
+- [Demo](http://todomvcforks.github.io/todomvc_backbone_sorting/architecture-examples/backbone/)
 
 ### Backbone.js + LMD
 
-LMD: Lazy Module Declaration - powerful yet simple loader/builder. LMD is not yet another RequireJS - it is different.
+> LMD: Lazy Module Declaration - powerful yet simple loader/builder. LMD is not yet another RequireJS - it is different.
 
 - [Project](https://github.com/azproduction/lmd/)
 - [Demo](http://azproduction.ru/lmd/examples/backbone_lmd/index.html)
@@ -121,12 +106,37 @@ Realtime implementation by Ishuah Kariuki.
 - [Project](https://github.com/ishuah91/Nodejs-MongoDb-TodoMVC)
 - [Demo](http://ishuah.com:8080/)
 
+### Ember.js + Persistence.js
+
+- [Source](https://github.com/todomvcforks/todomvc_emberjs_persistencejs)
+- [Demo](http://todomvcforks.github.io/todomvc_emberjs_persistencejs/labs/architecture-examples/emberjs_persistencejs/)
+
+### Ember.js + RequireJS
+
+The Ember code behind this application is almost an exact duplicate of the [example without RequireJS](http://todomvc.com/architecture-examples/emberjs). The code has been split into multiple files, using RequireJS to load them on demand.
+
+A great discussion took place discussing the simplicity of the TodoMVC demo application and the current complexity of marrying an Ember.js application with RequireJS. To learn more about the reasoning behind keeping this implementation separate, a link is provided below.
+
+- [Discussion](https://github.com/addyosmani/todomvc/pull/528)
+- [Source](https://github.com/stephenplusplus/todomvc/tree/emberjs_require/dependency-examples/emberjs_require)
+- [Demo](http://stephenplusplus.github.io/todomvc-emberjs-requirejs/dependency-examples/emberjs_require)
+
+### ExtJS using widgets
+
+- [Source](https://github.com/todomvcforks/todomvc_extjs_widgets)
+- [Demo](http://todomvcforks.github.io/todomvc_extjs_widgets/architecture-examples/extjs/)
+
+### Harmony + jQuery BBQ
+- [Project](https://github.com/fredyang/harmony)
+- [Source Architecture](https://github.com/fredyang/todomvc/tree/gh-pages/architecture-examples/harmony)
+- [Demo](http://jsbin.com/ixoxac/1/edit)
+
 ### LibJS
 
->LibJS - is a project with bunch of libraries:
-* MaskJS = brings syntax similar to zen coding and the fastest template engine.
-* CompoJS = brings OOP(Component Oriented Markup) to mask templates
-* IncludeJS = resource loader/builder (script, views, styles, images ... @also from external resources)
+> LibJS is a project with a bunch of libraries:
+* MaskJS: brings syntax similar to zen coding and the fastest template engine
+* CompoJS: brings OOP(Component Oriented Markup) to mask templates
+* IncludeJS: resource loader/builder (script, views, styles, images ... @also from external resources)
 * ... others
 
 - [Project](http://libjs.it)
@@ -134,16 +144,6 @@ Realtime implementation by Ishuah Kariuki.
 - [Source - Architecture](https://github.com/tenbits/todomvc/tree/gh-pages/labs/architecture-examples/libjs)
 - [Source - Dependency](https://github.com/tenbits/todomvc/tree/gh-pages/labs/dependency-examples/libjs)
 
-### Harmony + jQuery BBQ
-- [Project](https://github.com/fredyang/harmony)
-- [Source Architecture] (https://github.com/fredyang/todomvc/tree/gh-pages/architecture-examples/harmony)
-- [Demo](http://jsbin.com/ixoxac/1/edit)
+### Meteor with CoffeeScript
 
-
-### AngularFire
-
-> [Firebase](http://www.firebase.com) bindings for [AngularJS](http://angularjs.org) that will make it even easier for developers to write rich, real-time web applications using the two technologies.
-
-- [Project](https://github.com/firebase/angularFire)
-- [Demo](http://firebase.github.io/angularFire/examples/todomvc/)
-- [Blog post](https://www.firebase.com/blog/2013-03-29-firebase-bindings-for-angular.html)
+- [Source](https://github.com/marcandre/todomvc/tree/new_meteor)
