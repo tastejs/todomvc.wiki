@@ -69,7 +69,7 @@ Make sure to follow these:
 
 - Follow our [code style](https://github.com/addyosmani/todomvc/blob/gh-pages/contributing.md#code-style)
 - Use double-quotes in HTML and single-quotes in JS and CSS.
-- Use minified version of third-party code and put it in the `lib` folder.
+- Use bower components for your third-party dependencies and manually remove files that aren't required for your app to run.
 - Use a constant instead of the keyCode directly: `var ENTER_KEY = 13;`
 
 ### Dependency Management
