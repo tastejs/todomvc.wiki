@@ -55,6 +55,13 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 
 - [Source](https://github.com/arendjr/laces.js)
 
+### reactive.coffee
+
+A lightweight CoffeeScript library/DSL for reactive programming and for declaratively building dynamic web UIs.  It focuses on simplicity and on scalability in both performance and application architecture.
+
+- [Website](http://yang.github.io/reactive-coffee/)
+- [Source](https://github.com/yang/reactive-coffee/tree/0.0.1/examples/todomvc)
+
 ### VanillaJS by Ondras
 
 > A fresh take on the existing "vanillajs" implementation in pure JavaScript. This version is rather short and compact, leverages JS prototypes and event handling using the [EventListener paradigm](https://developer.mozilla.org/en-US/docs/DOM/EventListener). Its goal is to show that a viable solution is well possible without tons of kilobytes of external tools - and that this solution is readable, maintainable and usable.
