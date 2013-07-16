@@ -31,6 +31,13 @@ View part is done with Enfocus/Enlive.
 - [Source](https://github.com/Ensighten/Halo)
 - [Demo](http://ensighten.github.io/todomvc/labs/architecture-examples/halo/)
 
+### reactive.coffee
+
+A lightweight CoffeeScript library/DSL for reactive programming and for declaratively building dynamic web UIs.  It focuses on simplicity and on scalability in both performance and application architecture.
+
+- [Website](http://yang.github.io/reactive-coffee/)
+- [Source](https://github.com/yang/reactive-coffee/tree/0.0.1/examples/todomvc)
+
 
 ## Non-MV*
 
@@ -54,13 +61,6 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 > Laces.js provides you with a Model, but nothing more. It provides you with the laces to tie your model to whatever View or Controller you prefer. It consists of about 700 lines of JavaScript code, including whitespace and comments. Optionally, you can add one or more add-ons for extra features.
 
 - [Source](https://github.com/arendjr/laces.js)
-
-### reactive.coffee
-
-A lightweight CoffeeScript library/DSL for reactive programming and for declaratively building dynamic web UIs.  It focuses on simplicity and on scalability in both performance and application architecture.
-
-- [Website](http://yang.github.io/reactive-coffee/)
-- [Source](https://github.com/yang/reactive-coffee/tree/0.0.1/examples/todomvc)
 
 ### VanillaJS by Ondras
 
