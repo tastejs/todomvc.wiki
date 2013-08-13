@@ -3,7 +3,7 @@
 We have created this short spec to help you create awesome and consistent todo apps.
 Make sure to not only read it, but also understand.
 
-Our [template](https://github.com/addyosmani/todomvc/tree/gh-pages/template) should be used as the base when implementing a todo app. Before implementing, we recommend you interact with some of the other apps to see how they're built and how they behave. Check out the [Spine app](http://todomvc.com/architecture-examples/spine/index.html) if you need a reference implementation. If something is unclear or could be improved, [let us know](https://github.com/addyosmani/todomvc/issues).
+Our [template](https://github.com/tastejs/todomvc/tree/gh-pages/template) should be used as the base when implementing a todo app. Before implementing, we recommend you interact with some of the other apps to see how they're built and how they behave. Check out the [Spine app](http://todomvc.com/architecture-examples/spine/index.html) if you need a reference implementation. If something is unclear or could be improved, [let us know](https://github.com/tastejs/todomvc/issues).
 
 Apps should be written without any preprocessors (Sass/CoffeeScript/..) to reach the largest audience.
 
@@ -25,7 +25,7 @@ To make it easy to compare frameworks, the app should look and behave exactly li
 
 ### Compatibility
 
-We require apps to work in every browser we [support](https://github.com/addyosmani/todomvc/blob/gh-pages/contributing.md#browser-compatibility).
+We require apps to work in every browser we [support](https://github.com/tastejs/todomvc/blob/gh-pages/contributing.md#browser-compatibility).
 
 ### Structure
 
@@ -67,7 +67,7 @@ Please try to keep the HTML as close to the template as possible. Remove the com
 
 Make sure to follow these:
 
-- Follow our [code style](https://github.com/addyosmani/todomvc/blob/gh-pages/contributing.md#code-style)
+- Follow our [code style](https://github.com/tastejs/todomvc/blob/gh-pages/contributing.md#code-style)
 - Use double-quotes in HTML and single-quotes in JS and CSS.
 - Use bower components for your third-party dependencies and manually remove files that aren't required for your app to run.
 - Use a constant instead of the keyCode directly: `var ENTER_KEY = 13;`
