@@ -3,7 +3,7 @@
 We have created this short spec to help you create awesome and consistent todo apps.
 Make sure to not only read it, but also understand.
 
-Our [template](https://github.com/tastejs/todomvc/tree/gh-pages/template) should be used as the base when implementing a todo app. Before implementing, we recommend you interact with some of the other apps to see how they're built and how they behave. Check out the [Spine app](http://todomvc.com/architecture-examples/spine/index.html) if you need a reference implementation. If something is unclear or could be improved, [let us know](https://github.com/tastejs/todomvc/issues).
+Our [template](https://github.com/tastejs/todomvc/tree/gh-pages/template) should be used as the base when implementing a todo app. Before implementing, we recommend you interact with some of the other apps to see how they're built and how they behave. Check out the [Backbone app](http://todomvc.com/architecture-examples/backbone) if you need a reference implementation. If something is unclear or could be improved, [let us know](https://github.com/tastejs/todomvc/issues).
 
 Apps should be written without any preprocessors (Sass/CoffeeScript/..) to reach the largest audience.
 
