@@ -46,7 +46,7 @@ All examples should include a README describing the framework, the general imple
 
 ### Dependency Management
 
-Unless it conflicts with the project's best practices, your example should use [bower](http://twitter.github.com/bower/) for package management. Specify your dependencies in a `bower.json` file in the root directory of your app. The name of the component must follow the schema `todomvc-[framework]` and must include `todomvc-common` as dependency. An example `bower.json` could look like this:
+Unless it conflicts with the project's best practices, your example should use [bower](http://bower.io/) for package management. Specify your dependencies in a `bower.json` file in the root directory of your app. The name of the component must follow the schema `todomvc-[framework]` and must include `todomvc-common` as dependency. An example `bower.json` could look like this:
 
 ```
 {
