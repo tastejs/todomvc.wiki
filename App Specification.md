@@ -23,7 +23,7 @@ js/
 readme.md
 ```
 
-Try to follow this structure as close a possible while still keeping to the frameworks best practices.
+Try to follow this structure as close a possible while still keeping to the framework’s best practices.
 
 Components should be split up into separate files and placed into folders where it makes the most sense.
 
