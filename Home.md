@@ -1,6 +1,6 @@
 - [Contribution guidelines](https://github.com/addyosmani/todomvc/blob/gh-pages/contributing.md)
 
-- [[App specification]]
+- [Application specification](https://github.com/tastejs/todomvc/blob/gh-pages/app-spec.md)
 
 - [[Articles]]
 
