@@ -67,6 +67,7 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 > JavaScript implementation provides pure and native code without using any external libraries. Project is based just on HTML, CSS and JS but nothing more. This version is very similar to jQuery & handlebarsjs solution. Its goal is to show how simple is to implement TodoMVC without MVC model.
 
 - [Source](https://github.com/KamilLelonek/todomvc/tree/gh-pages/architecture-examples/javascript)
+- [Demo](http://squixy.zz.mu/todomvc/)
 
 ### VanillaJS by Ondras
 
