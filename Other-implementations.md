@@ -62,6 +62,12 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 
 - [Source](https://github.com/arendjr/laces.js)
 
+### JavaScript
+
+> JavaScript implementation provides pure and native code without using any external libraries. Project is based just on HTML, CSS and JS but nothing more. This version is very similar to jQuery & handlebarsjs solution. Its goal is to show how simple is to implement TodoMVC without MVC model.
+
+- [Source](https://github.com/KamilLelonek/todomvc/tree/gh-pages/architecture-examples/javascript)
+
 ### VanillaJS by Ondras
 
 > A fresh take on the existing "vanillajs" implementation in pure JavaScript. This version is rather short and compact, leverages JS prototypes and event handling using the [EventListener paradigm](https://developer.mozilla.org/en-US/docs/DOM/EventListener). Its goal is to show that a viable solution is well possible without tons of kilobytes of external tools - and that this solution is readable, maintainable and usable.
