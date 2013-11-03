@@ -145,19 +145,6 @@ A great discussion took place discussing the simplicity of the TodoMVC demo appl
 - [Source Architecture](https://github.com/fredyang/todomvc/tree/gh-pages/architecture-examples/harmony)
 - [Demo](http://jsbin.com/ixoxac/1/edit)
 
-### LibJS
-
-> LibJS is a project with a bunch of libraries:
-* MaskJS: brings syntax similar to zen coding and the fastest template engine
-* CompoJS: brings OOP(Component Oriented Markup) to mask templates
-* IncludeJS: resource loader/builder (script, views, styles, images ... @also from external resources)
-* ... others
-
-- [Project](http://libjs.it)
-- [Demo](http://libjs.it/todomvc/)
-- [Source - Architecture](https://github.com/tenbits/todomvc/tree/gh-pages/labs/architecture-examples/libjs)
-- [Source - Dependency](https://github.com/tenbits/todomvc/tree/gh-pages/labs/dependency-examples/libjs)
-
 ### Meteor with CoffeeScript
 
 - [Source](https://github.com/marcandre/todomvc/tree/new_meteor)
