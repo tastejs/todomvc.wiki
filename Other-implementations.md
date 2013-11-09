@@ -43,7 +43,7 @@ A lightweight CoffeeScript library/DSL for reactive programming and for declarat
 > sumerian.io is a JavaScript SPA (Single Page Application) development suite with an MV* (MVC, MVVM, and MVVMC) framework in Gilgamesh, a companion framework in Bitumen, a microtemplating engine in Uruk, dual Socket.IO connectors in Tigris/Euphrates, a server-side implementation in Enkidu, and a Gilgamesh application optimizer in Ziggurat. This suite empowers client and server JavaScript developers with the ability to build powerful applications that are robust, structured, and fast.
 
 - [Source](https://bitbucket.org/ihatemundays/sumerian.io-todomvc/src)
-- [Website](https://sumerian.io/todomvc/)
+- [Website](http://sumerian.io/todomvc/)
 
 ## Non-MV*
 
