@@ -156,3 +156,7 @@ A great discussion took place discussing the simplicity of the TodoMVC demo appl
 ### Meteor with CoffeeScript
 
 - [Source](https://github.com/marcandre/todomvc/tree/new_meteor)
+
+### knockoutjs + classBindingProvider
+
+- [Source](https://github.com/tastejs/todomvc/tree/e3fdaeb15f9aaee583d1acf19874052ea1235b16/labs/architecture-examples/knockoutjs_classBindingProvider)
