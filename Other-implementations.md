@@ -57,6 +57,14 @@ A lightweight CoffeeScript library/DSL for reactive programming and for declarat
 - [Website](http://abaaso.com)
 - [Demo](http://todomvc.abaaso.com/labs/dependency-examples/abaaso_require/)
 
+### AbsurdJS
+
+> AbsurdJS is a JavaScript library available for Node.js and the browser. It acts as a CSS and HTML preprocessor. There are a lot of build-in mixins called atoms and molecules. Having both, CSS and HTML preprocessing, you are able to create cutting edge web components. All for JavaScript and JavaScript for all.
+
+- [Source](https://github.com/krasimir/todomvc/tree/gh-pages/labs/architecture-examples/absurd)
+- [Website](http://absurdjs.com)
+- [Demo](http://absurdjs.com/todomvc/)
+
 ### ClojureScript + C2
 
 > Clojure is a lisp-dialect on the JVM, and ClojureScript is Clojure compiled to JavaScript.
