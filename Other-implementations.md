@@ -168,3 +168,14 @@ A great discussion took place discussing the simplicity of the TodoMVC demo appl
 ### knockoutjs + classBindingProvider
 
 - [Source](https://github.com/tastejs/todomvc/tree/e3fdaeb15f9aaee583d1acf19874052ea1235b16/labs/architecture-examples/knockoutjs_classBindingProvider)
+
+### React + Coffeescript
+
+Using [React](http://facebook.github.io/react/) and vanilla [Coffeescript](http://coffeescript.org), following [this](https://news.ycombinator.com/item?id=7232695) discussion.
+
+Heavily influenced by the [TodoMVC official implementation using react](https://github.com/tastejs/todomvc/tree/gh-pages/architecture-examples/react).
+
+Really simple and readable code, and as fast as React using JS.
+
+- [Demo](http://crubier.github.io/todomvc-react-coffee/)
+- [Source](https://github.com/crubier/todomvc-react-coffee)
