@@ -1,20 +1,23 @@
 Here are some ideas for sample projects you could create with a framework (or library) to demonstrate how they approach solving specific problems.
 
 * Calendar app
+* Calorie Counter (Weight loss) app
+* Gift app (find gifts for friends)
 * Photo sharing app
 * Reminders app
+* Gallery or Portfolio app
 * Recipes app
 * Quiz/trivia app
-* Calorie Counter / Weight loss app
 * YouTube API/search client
 * GitHub API client
-* Gallery or Portfolio app
 * Twitter client
 * Travel / day out app
+* Movies / IMDB search
+* Employee manager
+* Wine cellar (wine manager)
 * Simple game (e.g cards or LetterPress)
 * Tunes / Music finder / player
 * Dashboard
-* Gift app (find gifts for friends)
 * Instagram client
   That lets you share some pics and add effects to them using canvas and then save to file-system or upload to cloud. Also sorting.
 * Code search
@@ -35,6 +38,4 @@ Here are some ideas for sample projects you could create with a framework (or li
 * Snap and share client (Camera app, share to Drive)
 * Beautiful simple Analytics app
   Gives you just an overview of what’s going on with your site without puking numbers on you. Something like this app, only for the web: http://analytiksapp.com
-* Movies / IMDB search
-* Employee manager
-* Wine cellar (wine manager)
+
