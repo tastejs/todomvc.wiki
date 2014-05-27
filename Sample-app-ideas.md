@@ -9,6 +9,9 @@ Here are some ideas for sample projects you could create with a framework (or li
 * GitHub API client
 * Gallery or Portfolio app
 * Twitter client
+* Simple game (e.g cards or LetterPress)
+* Tunes / Music finder / player
+* Dashboard
 * Instagram client
   That lets you share some pics and add effects to them using canvas and then save to file-system or upload to cloud. Also sorting.
 * Code search
@@ -26,3 +29,6 @@ Here are some ideas for sample projects you could create with a framework (or li
 * Snap and share client (Camera app, share to Drive)
 * Beautiful simple Analytics app
   Gives you just an overview of what’s going on with your site without puking numbers on you. Something like this app, only for the web: http://analytiksapp.com
+* Movies / IMDB search
+* Employee manager
+* Wine cellar (wine manager)
