@@ -179,3 +179,15 @@ Really simple and readable code, and as fast as React using JS.
 
 - [Demo](http://crubier.github.io/todomvc-react-coffee/)
 - [Source](https://github.com/crubier/todomvc-react-coffee)
+
+### GWT + GAE Channel
+
+Using Google Web Toolkit + Google App Engine Channel API.
+
+Real-time & collaborative.
+
+Uses Command Pattern to distribute changes among clients and the server (only deltas, not whole objects are put on the wire). Based on this [Google I/O talk](http://www.youtube.com/watch?v=wWhd9ZwvCyw&t=29m44s) (10 minutes).
+
+- [Demo](http://gwttodomvc.appspot.com/)
+- [Source](https://github.com/dprotti/todomvc/tree/gwtgaechannel/labs/architecture-examples/gwt-gaechannel)
+- [Annotated Source](http://dprotti.github.io/gwttododoc/)
