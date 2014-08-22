@@ -1,1 +1,1 @@
-[Moved here](https://github.com/tastejs/todomvc/blob/gh-pages/app-spec.md)
+[Moved here](/tastejs/todomvc/blob/master/app-spec.md)
