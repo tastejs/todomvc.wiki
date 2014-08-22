@@ -1,6 +1,6 @@
-- [Contribution guidelines](https://github.com/addyosmani/todomvc/blob/gh-pages/contributing.md)
+- [Contribution guidelines](/tastejs/todomvc/blob/master/contributing.md)
 
-- [Application specification](https://github.com/tastejs/todomvc/blob/gh-pages/app-spec.md)
+- [Application specification](/tastejs/todomvc/blob/master/app-spec.md)
 
 - [[Articles]]
 
