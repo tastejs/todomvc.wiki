@@ -191,3 +191,9 @@ Uses Command Pattern to distribute changes among clients and the server (only de
 - [Demo](http://gwttodomvc.appspot.com/)
 - [Source](https://github.com/dprotti/todomvc/tree/gwtgaechannel/labs/architecture-examples/gwt-gaechannel)
 - [Annotated Source](http://dprotti.github.io/gwttododoc/)
+
+### FunScript (F#) + Ractive
+
+[FunScript](http://funscript.info/) is a lightweight F# library that lets you rapidly develop single-page applications. You can connect to external data sources and call REST APIs with intellisense, produce dashboards using JavaScript visualization libraries and write asynchronous computations easily without explicit callbacks.
+
+- [Source](https://github.com/alfonsogarciacaro/FunScript.Ractive.TodoMVC)
