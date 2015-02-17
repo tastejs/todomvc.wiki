@@ -27,7 +27,6 @@ Here are some ideas for sample projects you could create with a framework (or li
 * Code search
   * Group duplicates?
   * Improve project discovery
-  * A lot of devs I know used Google Code search to see how to use an undocumented method in popular frameworks, and lib authors used it to see if a method they wanted to change/deprecate was heavily used and how.
 * Note taking app
   * Could use the SimpleNote API
   * Live saving in localStorage
