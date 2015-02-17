@@ -11,9 +11,13 @@ Here are some ideas for sample projects you could create with a framework (or li
 * YouTube API/search client
 * GitHub API client
 * Twitter client
-* Travel / day out app
+* Travel app
+* Timetable app 
 * Movies / IMDB search
 * Employee manager
+* Offline book reader
+* Reddit client
+* Client-side VSCO/Darkroom app
 * Wine cellar (wine manager)
 * Simple game (e.g cards or LetterPress)
 * Tunes / Music finder / player
