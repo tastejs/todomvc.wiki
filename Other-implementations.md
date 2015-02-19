@@ -197,3 +197,9 @@ Uses Command Pattern to distribute changes among clients and the server (only de
 [FunScript](http://funscript.info/) is a lightweight F# library that lets you rapidly develop single-page applications. You can connect to external data sources and call REST APIs with intellisense, produce dashboards using JavaScript visualization libraries and write asynchronous computations easily without explicit callbacks.
 
 - [Source](https://github.com/alfonsogarciacaro/FunScript.Ractive.TodoMVC)
+
+### Agility [unmaintained]
+
+Agility.js is an MVC library for Javascript that lets you write maintainable and reusable browser code without the infrastructural overhead found in other MVC libraries. The goal is to enable developers to write web apps at least as quickly as with jQuery, while simplifying long-term maintainability through MVC objects.
+
+- [Source](https://github.com/tastejs/todomvc/tree/5ff915aadea326a1d3b41f3f36b001c98bd7dab0/examples/agilityjs)
