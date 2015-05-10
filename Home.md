@@ -5,6 +5,6 @@
 - [[Articles]]
 
 - [[Other implementations]]
-  *(implementation that didn't make it into the project)*
+  *(implementations that didn't make it into the project)*
 
 - [[Related projects]]
