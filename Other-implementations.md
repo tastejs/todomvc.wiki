@@ -126,7 +126,7 @@ Backbone example with sorting of todos using jQuery UI.
 Realtime implementation by Ishuah Kariuki.
 
 - [Project](https://github.com/ishuah91/Nodejs-MongoDb-TodoMVC)
-- [Demo](http://ishuah.com:8080/)
+- [Demo](http://todo.ishuah.com/)
 
 ### Ember.js + Persistence.js
 
