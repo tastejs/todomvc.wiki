@@ -195,3 +195,10 @@ Uses Command Pattern to distribute changes among clients and the server (only de
 Agility.js is an MVC library for Javascript that lets you write maintainable and reusable browser code without the infrastructural overhead found in other MVC libraries. The goal is to enable developers to write web apps at least as quickly as with jQuery, while simplifying long-term maintainability through MVC objects.
 
 - [Source](https://github.com/tastejs/todomvc/tree/5ff915aadea326a1d3b41f3f36b001c98bd7dab0/examples/agilityjs)
+
+### Meteor with Iron Router
+
+> [Meteor](https://www.meteor.com/) is a complete open source platform for building web and mobile apps in pure JavaScript. [Iron Meteor](https://github.com/iron-meteor) is a collection of packages that include [Iron Router](http://iron-meteor.github.io/iron-router/), a client and server side router designed specifically for Meteor.
+
+- [Source](https://github.com/redice44/iron-router-todomvc)
+- [Demo](http://iron-router-todomvc.meteor.com/)
