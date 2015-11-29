@@ -77,6 +77,13 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 - [Source](https://github.com/KamilLelonek/todomvc/tree/gh-pages/architecture-examples/javascript)
 - [Demo](http://squixy.zz.mu/todomvc/)
 
+### Preact + ES6
+
+> A Preact + ES6 + Webpack fork of the React TodoMVC implementation. Fast and ~7kb.
+
+- [Source](https://github.com/developit/preact-todomvc)
+- [Demo](http://developit.github.io/preact-todomvc/)
+
 ### VanillaJS by Ondras
 
 > A fresh take on the existing "vanillajs" implementation in pure JavaScript. This version is rather short and compact, leverages JS prototypes and event handling using the [EventListener paradigm](https://developer.mozilla.org/en-US/docs/DOM/EventListener). Its goal is to show that a viable solution is well possible without tons of kilobytes of external tools - and that this solution is readable, maintainable and usable.
