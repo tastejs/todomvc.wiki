@@ -6,7 +6,6 @@ Due to the current number of MVC/MVVM/MV* frameworks in circulation at the momen
 
 > The Broke Javascript Framework is a porting of the fantastic Django Web Framework on Javascript. It summarizes all the best concepts present in Django like url resolving, decoupling, DRY principle, project-specific settings and a pretty simple template engine. It could be put in the big Javascript MVC frameworks group outside there, but, as Django is, this is more a MTV (Model-Template-View) framework.
 
-- [Source](https://github.com/brokenseal/todomvc)
 - [Website](https://github.com/brokenseal/broke)
 
 ### ClojureScript One
@@ -45,9 +44,7 @@ A lightweight CoffeeScript library/DSL for reactive programming and for declarat
 
 > abaaso is a modern, lightweight Enterprise class RESTful JavaScript application framework. This version provides an alternative way to do the application with a focus on events & OOP, which create a reactive GUI. Sorting is implemented on the DataList with an SQL like syntax.
 
-- [Source](https://github.com/avoidwork/todomvc/tree/abaaso/labs/dependency-examples/abaaso_require)
 - [Website](http://abaaso.com)
-- [Demo](http://todomvc.abaaso.com/labs/dependency-examples/abaaso_require/)
 
 ### AbsurdJS
 
@@ -74,7 +71,6 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 
 > JavaScript implementation provides pure and native code without using any external libraries. Project is based just on HTML, CSS and JS but nothing more. This version is very similar to jQuery & handlebarsjs solution. Its goal is to show how simple is to implement TodoMVC without MVC model.
 
-- [Source](https://github.com/KamilLelonek/todomvc/tree/gh-pages/architecture-examples/javascript)
 - [Demo](http://squixy.zz.mu/todomvc/)
 
 ### Preact + ES6
@@ -99,7 +95,6 @@ This particular submission uses the [C2](https://github.com/lynaghk/c2) Clojure 
 > [Firebase](http://www.firebase.com) bindings for [AngularJS](http://angularjs.org) that will make it even easier for developers to write rich, real-time web applications using the two technologies.
 
 - [Project](https://github.com/firebase/angularFire)
-- [Demo](http://firebase.github.io/angularFire/examples/todomvc/)
 - [Blog post](https://www.firebase.com/blog/2013-03-29-firebase-bindings-for-angular.html)
 
 ### AngularJS + Persistence.js
@@ -125,8 +120,6 @@ Backbone example with sorting of todos using jQuery UI.
 > LMD: Lazy Module Declaration - powerful yet simple loader/builder. LMD is not yet another RequireJS - it is different.
 
 - [Project](https://github.com/azproduction/lmd/)
-- [Demo](http://azproduction.ru/lmd/examples/backbone_lmd/index.html)
-- [Source](https://github.com/azproduction/lmd/tree/master/examples/backbone_lmd)
 
 ### Backbone.js + Socket.IO + Express.js + MongoDB
 
@@ -188,8 +181,6 @@ Real-time & collaborative.
 Uses Command Pattern to distribute changes among clients and the server (only deltas, not whole objects are put on the wire). Based on this [Google I/O talk](http://www.youtube.com/watch?v=wWhd9ZwvCyw&t=29m44s) (10 minutes).
 
 - [Demo](http://gwttodomvc.appspot.com/)
-- [Source](https://github.com/dprotti/todomvc/tree/gwtgaechannel/labs/architecture-examples/gwt-gaechannel)
-- [Annotated Source](http://dprotti.github.io/gwttododoc/)
 
 ### FunScript (F#) + Ractive
 
