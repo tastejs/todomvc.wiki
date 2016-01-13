@@ -22,6 +22,9 @@ Here are some ideas for sample projects you could create with a framework (or li
 * Simple game (e.g cards or LetterPress)
 * Tunes / Music finder / player
 * Dashboard
+* Guitar tuner
+* Nearby (transport, cafes, anything)
+* File sharing app
 * Instagram client
   That lets you share some pics and add effects to them using canvas and then save to file-system or upload to cloud. Also sorting.
 * Code search
