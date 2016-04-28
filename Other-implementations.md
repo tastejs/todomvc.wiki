@@ -2,6 +2,24 @@ Due to the current number of MVC/MVVM/MV* frameworks in circulation at the momen
 
 ## MV*
 
+### Scala.js + Binding.scala
+
+[Binding.scala](https://github.com/ThoughtWorksInc/Binding.scala) is a data-binding framework for [Scala](http://www.scala-lang.org/), running on both JVM and [Scala.js](http://www.scala-js.org/).
+
+Binding.scala can be used as a **reactive web framework**.
+It enables you use native XML literal syntax to create reactive DOM nodes,
+which are able to automatically change whenever the data source changes.
+
+Binding.scala's TodoMVC application has the tiniest code size among all the TodoMVC implementations,
+only one source file, 150 lines of code!
+
+* [The Binding.scala Project Page](https://github.com/ThoughtWorksInc/Binding.scala)
+* [This “Binding.scala • TodoMVC” Project Page](https://github.com/ThoughtWorksInc/todo)
+* [This “Binding.scala • TodoMVC” DEMO](https://thoughtworksinc.github.io/todo)
+* [API documentation](https://oss.sonatype.org/service/local/repositories/releases/archive/com/thoughtworks/binding/unidoc_2.11/5.2.0/unidoc_2.11-5.2.0-javadoc.jar/!/com/thoughtworks/binding/package.html)
+* [Other live DEMOs](https://thoughtworksinc.github.io/Binding.scala/)
+* [Chat on Gitter](https://gitter.im/ThoughtWorksInc/Binding.scala)
+
 ### Broke.js
 
 > The Broke Javascript Framework is a porting of the fantastic Django Web Framework on Javascript. It summarizes all the best concepts present in Django like url resolving, decoupling, DRY principle, project-specific settings and a pretty simple template engine. It could be put in the big Javascript MVC frameworks group outside there, but, as Django is, this is more a MTV (Model-Template-View) framework.
