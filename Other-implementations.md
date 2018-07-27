@@ -4,7 +4,7 @@ Due to the current number of MVC/MVVM/MV* frameworks in circulation at the momen
 
 ### Espresso.js
 
-[Espresso.js](http://techlayer.com/espresso.js) is a tiny MVC framework with a focus on simplicity and speed: reactive views, no templating or JSX required, under 3kb.  An awesome side-effect is the ability to make static HTML pages interactive without using a templating language (designers will love you!).  The ToDoMVC source is a single 100 LOC file.
+[Espresso.js](http://techlayer.com/espresso.js) is a tiny MVC framework with a focus on clean separation of code & markup.  You get _reactive_ views (no templating, shadow DOM or JSX) and data binding in a simple 500 LOC file.  Make static HTML pages interactive without templating - designers will thank you!  The ToDoMVC source is a single 100 LOC file.
 
 - [Website](http://techlayer.com/espresso.js)
 - [Source](https://github.com/techlayer/espresso.js/tree/master/examples/todomvc)
