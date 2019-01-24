@@ -63,6 +63,12 @@ A lightweight CoffeeScript library/DSL for reactive programming and for declarat
 - [Website](http://yang.github.io/reactive-coffee/)
 - [Source](https://github.com/yang/reactive-coffee/tree/0.0.1/examples/todomvc)
 
+### Mithril 2 + MVVM + FRP + ES6 Modules
+
+Mithril 2 project structured following Model-View-ViewModel pattern and Functional Reactive Programming.
+
+- [Source](https://gitlab.com/fbn_/todomvc-mvvm-fpr-mithril)
+- [Demo](https://vibrant-euler-f47c30.netlify.com/#!/)
 
 ## Non-MV*
 
